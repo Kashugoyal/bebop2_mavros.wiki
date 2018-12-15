@@ -1,11 +1,3 @@
-Though Bebop 2 proved to be an excellent choice, there were some challenges:
-* The Linux BusyBox distro on the Bebop 2 does not include some basic functions and features such as a package manager and need to be installed. This requires knowledge of Linux file system and there is always a possibility that you may end up bricking the Bebop 2.
-* The flight stack on Bebop 2 is a giant monolithic program which does everything. This includes contolling actuators, reading sensors, video streaming, etc. This makes it extremely difficult to to just access or replace individual features without using Parrot SDK.
-* Accessing the camera devices on Bebop 2 for video streaming is difficult. Without sufficient knowledge of the hardware, it is hard to find the necessary video drivers.
-* The USB port on the Bebop 2 does not provide sufficient current to power up a Raspberry Pi Zero.
-
-An alternative choice would have been to develop the quadcopter from scratch, adding the minimal set of sensors and components crucial for the objective. Some basic research in his area is documented [here](https://docs.google.com/document/d/1N9_OK_7H25TOzW9Ty6zV8YLTL-zVpi25r5qyjRxC_QM/edit?usp=sharing).
-
 
 The Bebop 2 comes pre-loaded with a Linux distribution running Parrot's flight stack. Along with this there are a bunch of scripts for different functions such as what to do when the power button is pressed. The Parrot's flight stack is provided as binaries and any development will require setting up the Parrot SDK.
 
